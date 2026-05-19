@@ -1,4 +1,4 @@
-package com.example.Controller;
+package com.example.parkingsystem.Controller;
 
 import com.example.parkingsystem.Entity.*;
 import com.example.parkingsystem.Services.*;
